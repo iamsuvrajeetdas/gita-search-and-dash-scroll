@@ -1,0 +1,2 @@
+# Pre-generate VO once; reuse across sessions
+# Pattern: audio/vo/ch{NN}_{aspect_slug}_v{start}-{end}.mp3

@@ -1,0 +1,2 @@
+# Generate once per theme; reuse across matching chunks
+# e.g. images/themes/duty.png, clarity.png, equanimity.png

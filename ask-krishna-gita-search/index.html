@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ask Krishna — Gita Search</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="app" id="app">
+      <header class="chrome">
+        <div class="brand-row">
+          <p class="brand">Ask Krishna</p>
+          <p class="brand-sub">Bhagavad Gita search</p>
+        </div>
+        <label class="search-shell" for="q">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            id="q"
+            type="search"
+            autocomplete="off"
+            autocorrect="off"
+            spellcheck="false"
+            placeholder="Search verses, references, words…"
+            enterkeyhint="search"
+          />
+          <button type="button" id="clear" class="clear" hidden aria-label="Clear search">
+            ✕
+          </button>
+        </label>
+      </header>
+
+      <main class="layout">
+        <section class="results-pane" aria-label="Search results">
+          <p id="status" class="status" role="status">Type to search the Gita</p>
+          <div id="results" class="results"></div>
+        </section>
+
+        <section class="reader-pane" id="reader" aria-label="Verse reader" hidden>
+          <button type="button" class="back" id="back">← Results</button>
+          <p class="reader-ref" id="reader-ref"></p>
+          <h1 class="reader-title" id="reader-title"></h1>
+          <p class="reader-sanskrit" id="reader-sanskrit" lang="sa"></p>
+          <p class="reader-translit" id="reader-translit"></p>
+          <p class="reader-text" id="reader-text"></p>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

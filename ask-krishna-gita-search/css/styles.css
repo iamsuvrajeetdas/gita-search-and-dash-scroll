@@ -1,0 +1,265 @@
+:root {
+  --ink: #1c1712;
+  --muted: #6b5f52;
+  --line: #e6ddd1;
+  --paper: #f7f2ea;
+  --panel: #fffdf8;
+  --accent: #9a3412;
+  --accent-soft: #f3e0d4;
+  --mark: #f5d76e;
+  --shadow: 0 18px 40px rgba(28, 23, 18, 0.08);
+  --radius: 14px;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Source Sans 3", "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, #ffe8d2 0%, transparent 55%),
+    radial-gradient(900px 400px at 100% 0%, #efe4d4 0%, transparent 50%),
+    linear-gradient(180deg, #f3ebe0 0%, var(--paper) 40%, #efe7db 100%);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+body {
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 920px;
+  margin: 0 auto;
+  min-height: 100vh;
+  padding: 20px 16px 48px;
+}
+
+.chrome {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  padding: 8px 0 14px;
+  backdrop-filter: blur(10px);
+  background: linear-gradient(180deg, rgba(247, 242, 234, 0.92), rgba(247, 242, 234, 0.72));
+}
+
+.brand-row {
+  margin-bottom: 12px;
+}
+
+.brand {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.brand-sub {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.search-shell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.search-icon {
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.search-shell input {
+  flex: 1;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 1.05rem;
+  color: var(--ink);
+  min-width: 0;
+}
+
+.search-shell input::placeholder {
+  color: #9a8c7c;
+}
+
+.clear {
+  border: 0;
+  background: var(--accent-soft);
+  color: var(--accent);
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.layout {
+  margin-top: 8px;
+}
+
+.status {
+  margin: 8px 4px 14px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.section {
+  margin-bottom: 18px;
+}
+
+.section-title {
+  margin: 0 4px 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.result {
+  width: 100%;
+  display: block;
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  padding: 14px 10px;
+  cursor: pointer;
+  transition: background 120ms ease, transform 120ms ease;
+}
+
+.result:hover,
+.result:focus-visible {
+  background: rgba(255, 253, 248, 0.9);
+  outline: none;
+}
+
+.result:active {
+  transform: scale(0.995);
+}
+
+.result-ref {
+  margin: 0 0 4px;
+  font-weight: 700;
+  color: var(--accent);
+  font-size: 0.92rem;
+}
+
+.result-title {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.result-snippet {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.45;
+  font-size: 0.98rem;
+}
+
+.result-snippet mark {
+  background: var(--mark);
+  color: var(--ink);
+  padding: 0 2px;
+  border-radius: 3px;
+}
+
+.reader-pane {
+  animation: rise 220ms ease;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 18px 18px 28px;
+}
+
+.back {
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  padding: 0;
+  margin-bottom: 14px;
+  cursor: pointer;
+}
+
+.reader-ref {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.reader-title {
+  margin: 6px 0 16px;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  line-height: 1.2;
+}
+
+.reader-sanskrit {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+  line-height: 1.55;
+  color: #3a2f24;
+}
+
+.reader-translit {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.reader-text {
+  margin: 0;
+  font-size: 1.12rem;
+  line-height: 1.65;
+}
+
+.reader-text mark {
+  background: var(--mark);
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+.empty {
+  padding: 28px 10px;
+  color: var(--muted);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 860px) {
+  .app {
+    padding-top: 28px;
+  }
+}
