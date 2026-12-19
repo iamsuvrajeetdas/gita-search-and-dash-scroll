@@ -1,1 +1,1 @@
-# Dash app package (placeholders only)
+# Dash Gita scroll package

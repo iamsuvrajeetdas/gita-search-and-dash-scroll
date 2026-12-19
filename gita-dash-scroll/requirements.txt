@@ -1,4 +1,1 @@
-dash
-pandas
-gunicorn
-# versions TBD at implementation time
+dash>=2.14,<4
